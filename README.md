@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Wanjiru 👋
 
-<!--
-**wanjiru-noreen/wanjiru-noreen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a developer based in Kisumu. I build games using C# and the Unity Engine.
 
-Here are some ideas to get you started:
+## About me
+- Pronouns: she
+- Currently: focused on game development with C# and Unity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Languages: C#
+- Tools & frameworks: Unity Engine
+
+## Projects
+- [skills-introduction-to-github](https://github.com/wanjiru-noreen/skills-introduction-to-github) — GitHub Skills exercise
+
+## Contact
+- GitHub: [@wanjiru-noreen](https://github.com/wanjiru-noreen)
+
+Thanks for visiting my profile — I’m learning, building, and open to collaborations!
