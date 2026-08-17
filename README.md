@@ -1,6 +1,6 @@
 # Hi, I'm Wanjiru 👋
 
-I’m a developer based in Kisumu. I build games using C# and the Unity Engine.
+I’m a software developer. I build games using C# and the Unity Engine.
 
 ## About me
 - Pronouns: she
