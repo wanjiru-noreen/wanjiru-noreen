@@ -1,19 +1,45 @@
-# Hi, I'm Wanjiru 👋
+# Hi, I'm Wanjiru Noreen 👋
 
-I’m a software developer. I build games using C# and the Unity Engine.
+I'm a software developer who enjoys building practical software solutions, exploring new technologies, and turning ideas into working products.
 
-## About me
-- Pronouns: she
-- Currently: focused on game development with C# and Unity
+Currently focused on backend development with Go and Java, while exploring UI/UX design.
+
+## About Me
+
+- 👩‍💻 Software Developer
+- 🌱 Currently growing my skills in Go, Java and PostgreSQL.
+- 🎨 Exploring UI/UX design and product development.
+- ⚙️ Interested in backend engineering and building scalable systems.
+- 🤝 Open to collaborations and learning opportunities.
 
 ## Skills
-- Languages: C#
-- Tools & frameworks: Unity Engine
+
+**Languages**
+- Go
+- Java
+
+**Databases**
+- PostgreSQL
+- SQLite
+
+**Tools & Technologies**
+- Git & GitHub
+- Spring Boot
+- Figma
+- REST APIs
+- gRPC
 
 ## Projects
-- [skills-introduction-to-github](https://github.com/wanjiru-noreen/skills-introduction-to-github) — GitHub Skills exercise
 
-## Contact
+- **[Halisi](https://github.com/wanjiru-noreen/halisi)** – A platform connecting customers with verified cooking gas vendors.
+- **[FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend)** – Contributing to backend development for a ride-hailing platform.
+- **[Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go)** – Exploring payment integrations and Go-based payment infrastructure.
+- **[Skills Introduction to GitHub](https://github.com/wanjiru-noreen/skills-introduction-to-github)** – GitHub Skills exercise.
+
+## Connect With Me
+
 - GitHub: [@wanjiru-noreen](https://github.com/wanjiru-noreen)
 
-Thanks for visiting my profile — I’m learning, building, and open to collaborations!
+---
+
+*Learning, building, experimenting, and getting better with every project.*
