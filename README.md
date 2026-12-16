@@ -18,12 +18,12 @@ My interests span product design, game development, software engineering, access
 
 | Category | Technologies |
 |---|---|
-| Product Design | ![Figma](https://img.shields.io/badge/Figma-B97691?style=flat-square) ![UI/UX](https://img.shields.io/badge/UI%2FUX-B97691?style=flat-square) ![Prototyping](https://img.shields.io/badge/Prototyping-B97691?style=flat-square) ![Design Systems](https://img.shields.io/badge/Design%20Systems-B97691?style=flat-square) |
-| Frontend | ![JavaScript](https://img.shields.io/badge/JavaScript-936D98?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-936D98?style=flat-square) ![React](https://img.shields.io/badge/React-936D98?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-936D98?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-936D98?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-936D98?style=flat-square) |
-| Backend | ![Go](https://img.shields.io/badge/Go-A66A80?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-A66A80?style=flat-square) ![gRPC](https://img.shields.io/badge/gRPC-A66A80?style=flat-square) |
-| Databases | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-936D98?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-936D98?style=flat-square) |
-| Game Development (Learning) | ![Unity](https://img.shields.io/badge/Unity-B97691?style=flat-square) ![Godot](https://img.shields.io/badge/Godot-B97691?style=flat-square) ![C#](https://img.shields.io/badge/C%23-B97691?style=flat-square) ![GDScript](https://img.shields.io/badge/GDScript-B97691?style=flat-square) |
-| Developer Tools | ![Git](https://img.shields.io/badge/Git-59354D?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-59354D?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-59354D?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-59354D?style=flat-square) |
+| Product Design | ![Figma](https://img.shields.io/badge/Figma-D94B9C?style=flat-square&logo=figma&logoColor=white) ![UI/UX](https://img.shields.io/badge/UI%2FUX-D94B9C?style=flat-square) ![Prototyping](https://img.shields.io/badge/Prototyping-D94B9C?style=flat-square) ![Design Systems](https://img.shields.io/badge/Design%20Systems-D94B9C?style=flat-square) |
+| Frontend | ![JavaScript](https://img.shields.io/badge/JavaScript-A66BC8?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-A66BC8?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-A66BC8?style=flat-square&logo=react&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-A66BC8?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-A66BC8?style=flat-square&logo=css&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-A66BC8?style=flat-square&logo=tailwindcss&logoColor=white) |
+| Backend | ![Go](https://img.shields.io/badge/Go-C43A8B?style=flat-square&logo=go&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-C43A8B?style=flat-square) ![gRPC](https://img.shields.io/badge/gRPC-C43A8B?style=flat-square&logo=grpc&logoColor=white) |
+| Databases | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-A66BC8?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-A66BC8?style=flat-square&logo=sqlite&logoColor=white) |
+| Game Development (Learning) | ![Unity](https://img.shields.io/badge/Unity-D94B9C?style=flat-square&logo=unity&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-D94B9C?style=flat-square&logo=godotengine&logoColor=white) ![C#](https://img.shields.io/badge/C%23-D94B9C?style=flat-square) ![GDScript](https://img.shields.io/badge/GDScript-D94B9C?style=flat-square) |
+| Developer Tools | ![Git](https://img.shields.io/badge/Git-9C397F?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-9C397F?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-9C397F?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-9C397F?style=flat-square&logo=linux&logoColor=white) |
 
 <img src="assets/projects.svg" alt="Featured Projects" width="100%">
 
@@ -47,7 +47,7 @@ My interests span product design, game development, software engineering, access
 - **FlexiRide:** Contributed to backend services and mobile API authentication.
 - **Paykit Go:** Implemented Airtel Money OAuth token management with caching, refresh and concurrency tests.
 
-<p align="center"><a href="https://portfolio-topaz-nu-l4hexxuqbs.vercel.app"><img src="https://img.shields.io/badge/Explore_my_design_portfolio-893C60?style=for-the-badge" alt="Explore my design portfolio"></a></p>
+<p align="center"><a href="https://portfolio-topaz-nu-l4hexxuqbs.vercel.app"><img src="https://img.shields.io/badge/Explore_my_design_portfolio-C21882?style=for-the-badge" alt="Explore my design portfolio"></a></p>
 
 <img src="assets/journey.svg" alt="Professional Journey" width="100%">
 
