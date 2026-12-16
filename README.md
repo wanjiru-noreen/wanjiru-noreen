@@ -1,45 +1,57 @@
-# Hi, I'm Wanjiru Noreen 👋
-
-I'm a software developer who enjoys building practical software solutions, exploring new technologies, and turning ideas into working products.
-
-Currently focused on backend development with Go and Java, while exploring UI/UX design.
-
-## About Me
-
-- 👩‍💻 Software Developer
-- 🌱 Currently growing my skills in Go, Java and PostgreSQL.
-- 🎨 Exploring UI/UX design and product development.
-- ⚙️ Interested in backend engineering and building scalable systems.
-- 🤝 Open to collaborations and learning opportunities.
-
-## Skills
-
-**Languages**
-- Go
-- Java
-
-**Databases**
-- PostgreSQL
-- SQLite
-
-**Tools & Technologies**
-- Git & GitHub
-- Spring Boot
-- Figma
-- REST APIs
-- gRPC
-
-## Projects
-
-- **[Halisi](https://github.com/wanjiru-noreen/halisi)** – A platform connecting customers with verified cooking gas vendors.
-- **[FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend)** – Contributing to backend development for a ride-hailing platform.
-- **[Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go)** – Exploring payment integrations and Go-based payment infrastructure.
-- **[Skills Introduction to GitHub](https://github.com/wanjiru-noreen/skills-introduction-to-github)** – GitHub Skills exercise.
-
-## Connect With Me
-
-- GitHub: [@wanjiru-noreen](https://github.com/wanjiru-noreen)
+<h1 align="center">Wanjiru Noreen</h1>
+<p align="center"><strong>Product Designer · Software Developer · Aspiring Game Developer</strong></p>
+<p align="center">Designing thoughtful experiences. Engineering practical solutions. Exploring interactive worlds.</p>
 
 ---
 
-*Learning, building, experimenting, and getting better with every project.*
+## About me
+
+I'm a Kenya-based designer and developer working at the intersection of design, technology and interactive experiences. I enjoy turning complex problems into intuitive products, from early research and prototypes to implementation.
+
+- **Product design:** UI/UX, accessibility, user flows and interactive prototypes.
+- **Software engineering:** Go, web development, APIs and payment integrations.
+- **Game development:** Learning Unity and Godot through hands-on projects.
+- **Community:** Zone01 Kisumu, GameUp Academy and open-source collaboration.
+- **Entrepreneurship:** Co-founder of Brencodes.
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Product design | Figma, wireframing, prototyping, design systems |
+| Frontend | JavaScript, TypeScript, HTML, CSS, React, Tailwind CSS |
+| Backend | Go, REST APIs, gRPC |
+| Databases | PostgreSQL, SQLite |
+| Development tools | Git, GitHub, Docker, Linux |
+| Currently learning | Unity, Godot, C#, GDScript |
+
+## Selected work
+
+| Project | Focus |
+| --- | --- |
+| [Halisi](https://github.com/wanjiru-noreen/halisi) | Product design and development for a cooking gas marketplace |
+| MatLink | Accessible public transport product design |
+| [FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend) | Ride-hailing platform; backend services, mobile UI and API security |
+| Bliss Atelier Perfumes | E-commerce experience, administration and SEO |
+| TerraDetective | Earth science data visualization and dashboard design |
+| Wapi | Mobile product design and interactive user flows |
+| [Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go) | Payment infrastructure and Airtel Money authentication |
+| [2D Game Development](https://github.com/wanjiru-noreen/2D-game-dev) | Exploring game mechanics and interactive experiences |
+
+## Currently building toward
+
+- Creating accessible, research-driven digital products.
+- Developing playable games and strengthening my game development fundamentals.
+- Contributing to meaningful open-source projects.
+- Building reliable software that solves real-world problems.
+
+## Let's connect
+
+I'm open to product design, software development, game development learning opportunities and open-source collaborations.
+
+- [GitHub](https://github.com/wanjiru-noreen)
+- [Email](mailto:mynahnoreen@gmail.com)
+
+---
+
+<p align="center"><em>Curiosity drives the design. Code brings it to life.</em></p>
