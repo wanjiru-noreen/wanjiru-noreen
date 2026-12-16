@@ -1,20 +1,20 @@
 <p align="center"><img src="assets/profile-banner.svg" alt="Wanjiru Noreen — Product Designer, Game Developer, Software Developer" width="100%"></p>
 
-# Hi, I'm Wanjiru Noreen 👋
+<h1 align="center">♡ Hi, I'm Wanjiru Noreen 👋 ♡</h1>
 
-**Product Designer | Game Developer | Software Developer**
+<p align="center"><strong>Product Designer | Game Developer | Software Developer</strong></p>
 
-*Designing meaningful experiences. Building practical solutions. Creating interactive worlds.*
+<p align="center"><em>Designing meaningful experiences. Building practical solutions. Creating interactive worlds.</em></p>
 
-📍 Kenya
+<p align="center">🌷 📍 Kenya 🌷</p>
 
-## 🌸 About Me
+<img src="assets/about.svg" alt="About Me" width="100%">
 
 I'm a multidisciplinary designer and developer passionate about the intersection of technology, creativity and human experience.
 
 My interests span product design, game development, software engineering, accessibility and open-source technology.
 
-## 🎀 Technical Toolkit
+<img src="assets/toolkit.svg" alt="Technical Toolkit" width="100%">
 
 | Category | Technologies |
 |---|---|
@@ -25,47 +25,47 @@ My interests span product design, game development, software engineering, access
 | Game Development (Learning) | ![Unity](https://img.shields.io/badge/Unity-B97691?style=flat-square) ![Godot](https://img.shields.io/badge/Godot-B97691?style=flat-square) ![C#](https://img.shields.io/badge/C%23-B97691?style=flat-square) ![GDScript](https://img.shields.io/badge/GDScript-B97691?style=flat-square) |
 | Developer Tools | ![Git](https://img.shields.io/badge/Git-59354D?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-59354D?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-59354D?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-59354D?style=flat-square) |
 
-## ✨ Featured Projects
+<img src="assets/projects.svg" alt="Featured Projects" width="100%">
 
 | Project | Description |
 |---|---|
-| **[Covenant](https://thecovenantparty.com/)** | Client website, UI/UX design and frontend development. |
-| **Bliss Atelier Perfumes** | E-commerce design, development, administration and SEO. |
-| **Wapi** | Mobile product design, live streaming experiences and payment interfaces. |
-| **MatLink** | Accessible public transport solutions for Kenya. |
-| **Halisi** | Digital marketplace connecting customers with verified cooking gas vendors. |
-| **TerraDetective** | NASA Space Apps project focused on Earth science data visualization. |
-| **[FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend)** | Ride-hailing platform, backend engineering and mobile API security. |
-| **[Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go)** | Open-source payment infrastructure and Airtel Money integration. |
-| **[2D Game Development](https://github.com/wanjiru-noreen/2D-game-dev)** | Exploring gameplay mechanics and interactive experiences. |
+| 🌸 **[Covenant](https://thecovenantparty.com/)** | Client website, UI/UX design and frontend development. |
+| 🌸 **Bliss Atelier Perfumes** | E-commerce design, development, administration and SEO. |
+| 🌸 **Wapi** | Mobile product design, live streaming experiences and payment interfaces. |
+| 🌸 **MatLink** | Accessible public transport solutions for Kenya. |
+| 🌸 **Halisi** | Digital marketplace connecting customers with verified cooking gas vendors. |
+| 🌸 **TerraDetective** | NASA Space Apps project focused on Earth science data visualization. |
+| 🌸 **[FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend)** | Ride-hailing platform, backend engineering and mobile API security. |
+| 🌸 **[Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go)** | Open-source payment infrastructure and Airtel Money integration. |
+| 🌸 **[2D Game Development](https://github.com/wanjiru-noreen/2D-game-dev)** | Exploring gameplay mechanics and interactive experiences. |
 
-## 🌷 Professional Journey
+<img src="assets/journey.svg" alt="Professional Journey" width="100%">
 
-- **Zone01 Kisumu** — Software engineering and peer-to-peer learning.
-- **GameUp Academy** — Junior Unity Developer pathway.
-- **Nia Afrika** — Product design challenges and professional growth.
-- **Open Source** — Collaborative software development and contributions.
+- ♡ **Zone01 Kisumu** — Software engineering and peer-to-peer learning.
+- ♡ **GameUp Academy** — Junior Unity Developer pathway.
+- ♡ **Nia Afrika** — Product design challenges and professional growth.
+- ♡ **Open Source** — Collaborative software development and contributions.
 
-## 🌱 Currently Exploring
+<img src="assets/exploring.svg" alt="Currently Exploring" width="100%">
 
-- Game design and development
-- Human-centered product design
-- Digital accessibility
-- Scalable software architecture
-- Open-source technologies
+- 🌷 Game design and development
+- 🌷 Human-centered product design
+- 🌷 Digital accessibility
+- 🌷 Scalable software architecture
+- 🌷 Open-source technologies
 
-## 💗 GitHub Statistics
+<img src="assets/stats.svg" alt="GitHub Statistics" width="100%">
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=wanjiru-noreen&amp;show_icons=true&amp;title_color=893C60&amp;text_color=59354D&amp;icon_color=B97691&amp;bg_color=FFF5F8&amp;border_color=E8C3D1" alt="GitHub statistics"></p>
 
-## 💌 Let's Connect
+<img src="assets/connect.svg" alt="Let's Connect" width="100%">
 
 Open to professional opportunities, creative collaborations and meaningful projects.
 
-- GitHub: [@wanjiru-noreen](https://github.com/wanjiru-noreen)
-- Email: [mynahnoreen@gmail.com](mailto:mynahnoreen@gmail.com)
-- Portfolio
-- LinkedIn
+- 🎀 GitHub: [@wanjiru-noreen](https://github.com/wanjiru-noreen)
+- 🎀 Email: [mynahnoreen@gmail.com](mailto:mynahnoreen@gmail.com)
+- 🎀 Portfolio
+- 🎀 LinkedIn
 
 ---
 
