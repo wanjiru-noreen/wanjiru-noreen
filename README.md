@@ -64,8 +64,8 @@ Open to professional opportunities, creative collaborations and meaningful proje
 
 - 🎀 GitHub: [@wanjiru-noreen](https://github.com/wanjiru-noreen)
 - 🎀 Email: [mynahnoreen@gmail.com](mailto:mynahnoreen@gmail.com)
-- 🎀 Portfolio
-- 🎀 LinkedIn
+- 🎀 [Portfolio](https://portfolio-topaz-nu-l4hexxuqbs.vercel.app)
+- 🎀 [LinkedIn](https://www.linkedin.com/in/wanjiru-noreen-39126823b/)
 
 ---
 
