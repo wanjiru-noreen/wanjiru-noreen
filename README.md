@@ -28,7 +28,7 @@ I'm a Kenya-based designer and developer working at the intersection of design, 
 
 | Project | Focus |
 | --- | --- |
-| Covenant | Client project |
+| [The Covenant Party](https://thecovenantparty.com/) | Led UI/UX design and frontend development for a responsive civic information website, focusing on accessibility, intuitive navigation and public resources. Phase 1 successfully launched. |
 | [Halisi](https://github.com/wanjiru-noreen/halisi) | Product design and development for a cooking gas marketplace |
 | MatLink | Accessible public transport product design |
 | [FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend) | Ride-hailing platform; backend services, mobile UI and API security |
