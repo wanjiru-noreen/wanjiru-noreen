@@ -1,57 +1,72 @@
-<h1 align="center">Wanjiru Noreen</h1>
-<p align="center"><strong>Product Designer · Game Developer · Software Developer</strong></p>
-<p align="center">Designing thoughtful experiences. Engineering practical solutions. Exploring interactive worlds.</p>
+<p align="center"><img src="assets/profile-banner.svg" alt="Wanjiru Noreen — Product Designer, Game Developer, Software Developer" width="100%"></p>
+
+# Hi, I'm Wanjiru Noreen 👋
+
+**Product Designer | Game Developer | Software Developer**
+
+*Designing meaningful experiences. Building practical solutions. Creating interactive worlds.*
+
+📍 Kenya
+
+## 🌸 About Me
+
+I'm a multidisciplinary designer and developer passionate about the intersection of technology, creativity and human experience.
+
+My interests span product design, game development, software engineering, accessibility and open-source technology.
+
+## 🎀 Technical Toolkit
+
+| Category | Technologies |
+|---|---|
+| Product Design | ![Figma](https://img.shields.io/badge/Figma-B97691?style=flat-square) ![UI/UX](https://img.shields.io/badge/UI%2FUX-B97691?style=flat-square) ![Prototyping](https://img.shields.io/badge/Prototyping-B97691?style=flat-square) ![Design Systems](https://img.shields.io/badge/Design%20Systems-B97691?style=flat-square) |
+| Frontend | ![JavaScript](https://img.shields.io/badge/JavaScript-936D98?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-936D98?style=flat-square) ![React](https://img.shields.io/badge/React-936D98?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-936D98?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-936D98?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-936D98?style=flat-square) |
+| Backend | ![Go](https://img.shields.io/badge/Go-A66A80?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-A66A80?style=flat-square) ![gRPC](https://img.shields.io/badge/gRPC-A66A80?style=flat-square) |
+| Databases | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-936D98?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-936D98?style=flat-square) |
+| Game Development (Learning) | ![Unity](https://img.shields.io/badge/Unity-B97691?style=flat-square) ![Godot](https://img.shields.io/badge/Godot-B97691?style=flat-square) ![C#](https://img.shields.io/badge/C%23-B97691?style=flat-square) ![GDScript](https://img.shields.io/badge/GDScript-B97691?style=flat-square) |
+| Developer Tools | ![Git](https://img.shields.io/badge/Git-59354D?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-59354D?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-59354D?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-59354D?style=flat-square) |
+
+## ✨ Featured Projects
+
+| Project | Description |
+|---|---|
+| **[Covenant](https://thecovenantparty.com/)** | Client website, UI/UX design and frontend development. |
+| **Bliss Atelier Perfumes** | E-commerce design, development, administration and SEO. |
+| **Wapi** | Mobile product design, live streaming experiences and payment interfaces. |
+| **MatLink** | Accessible public transport solutions for Kenya. |
+| **Halisi** | Digital marketplace connecting customers with verified cooking gas vendors. |
+| **TerraDetective** | NASA Space Apps project focused on Earth science data visualization. |
+| **[FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend)** | Ride-hailing platform, backend engineering and mobile API security. |
+| **[Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go)** | Open-source payment infrastructure and Airtel Money integration. |
+| **[2D Game Development](https://github.com/wanjiru-noreen/2D-game-dev)** | Exploring gameplay mechanics and interactive experiences. |
+
+## 🌷 Professional Journey
+
+- **Zone01 Kisumu** — Software engineering and peer-to-peer learning.
+- **GameUp Academy** — Junior Unity Developer pathway.
+- **Nia Afrika** — Product design challenges and professional growth.
+- **Open Source** — Collaborative software development and contributions.
+
+## 🌱 Currently Exploring
+
+- Game design and development
+- Human-centered product design
+- Digital accessibility
+- Scalable software architecture
+- Open-source technologies
+
+## 💗 GitHub Statistics
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=wanjiru-noreen&amp;show_icons=true&amp;title_color=893C60&amp;text_color=59354D&amp;icon_color=B97691&amp;bg_color=FFF5F8&amp;border_color=E8C3D1" alt="GitHub statistics"></p>
+
+## 💌 Let's Connect
+
+Open to professional opportunities, creative collaborations and meaningful projects.
+
+- GitHub: [@wanjiru-noreen](https://github.com/wanjiru-noreen)
+- Email: [mynahnoreen@gmail.com](mailto:mynahnoreen@gmail.com)
+- Portfolio
+- LinkedIn
 
 ---
 
-## About me
-
-I'm a Kenya-based designer and developer working at the intersection of design, technology and interactive experiences. I enjoy turning complex problems into intuitive products, from early research and prototypes to implementation.
-
-- **Product design:** UI/UX, accessibility, user flows and interactive prototypes.
-- **Software engineering:** Go, web development, APIs and payment integrations.
-- **Game development:** Learning Unity and Godot through hands-on projects.
-- **Professional journey & communities:** Zone01 Kisumu, GameUp Academy, Nia Afrika and open-source collaboration.
-
-## Technical toolkit
-
-| Area | Technologies |
-| --- | --- |
-| Product design | Figma, wireframing, prototyping, design systems |
-| Frontend | JavaScript, TypeScript, HTML, CSS, React, Tailwind CSS |
-| Backend | Go, REST APIs, gRPC |
-| Databases | PostgreSQL, SQLite |
-| Development tools | Git, GitHub, Docker, Linux |
-| Currently learning | Unity, Godot, C#, GDScript |
-
-## Selected work
-
-| Project | Focus |
-| --- | --- |
-| [The Covenant Party](https://thecovenantparty.com/) | Led UI/UX design and frontend development for a responsive civic information website, focusing on accessibility, intuitive navigation and public resources. Phase 1 successfully launched. |
-| [Halisi](https://github.com/wanjiru-noreen/halisi) | Product design and development for a cooking gas marketplace |
-| MatLink | Accessible public transport product design |
-| [FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend) | Ride-hailing platform; backend services, mobile UI and API security |
-| Bliss Atelier Perfumes | E-commerce experience, administration and SEO |
-| TerraDetective | Earth science data visualization and dashboard design |
-| Wapi | Mobile product design and interactive user flows |
-| [Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go) | Payment infrastructure and Airtel Money authentication |
-| [2D Game Development](https://github.com/wanjiru-noreen/2D-game-dev) | Exploring game mechanics and interactive experiences |
-
-## Currently building toward
-
-- Creating accessible, research-driven digital products.
-- Developing playable games and strengthening my game development fundamentals.
-- Contributing to meaningful open-source projects.
-- Building reliable software that solves real-world problems.
-
-## Let's connect
-
-I'm open to product design, software development, game development learning opportunities and open-source collaborations.
-
-- [GitHub](https://github.com/wanjiru-noreen)
-- [Email](mailto:mynahnoreen@gmail.com)
-
----
-
-<p align="center"><em>Curiosity drives the design. Code brings it to life.</em></p>
+<p align="center">♡ &nbsp; <em>Curiosity drives the design. Code brings it to life.</em> &nbsp; ♡</p>
