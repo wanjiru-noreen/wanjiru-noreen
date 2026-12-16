@@ -30,14 +30,24 @@ My interests span product design, game development, software engineering, access
 | Project | Description |
 |---|---|
 | 🌸 **[Covenant](https://thecovenantparty.com/)** | Client website, UI/UX design and frontend development. |
-| 🌸 **Bliss Atelier Perfumes** | E-commerce design, development, administration and SEO. |
+| 🌸 **[Bliss Atelier Perfumes](https://github.com/bmutugii/Bliss-Atelier-Perfumes)** | E-commerce design, development, administration and SEO. |
 | 🌸 **Wapi** | Mobile product design, live streaming experiences and payment interfaces. |
-| 🌸 **MatLink** | Accessible public transport solutions for Kenya. |
-| 🌸 **Halisi** | Digital marketplace connecting customers with verified cooking gas vendors. |
+| 🌸 **[MatLink](https://github.com/wanjiru-noreen/matlink)** | Accessible public transport solutions for Kenya. |
+| 🌸 **[Halisi](https://github.com/wanjiru-noreen/halisi)** | Digital marketplace connecting customers with verified cooking gas vendors. |
 | 🌸 **TerraDetective** | NASA Space Apps project focused on Earth science data visualization. |
 | 🌸 **[FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend)** | Ride-hailing platform, backend engineering and mobile API security. |
 | 🌸 **[Paykit Go](https://github.com/Flying-Tea-Squad/paykit-go)** | Open-source payment infrastructure and Airtel Money integration. |
 | 🌸 **[2D Game Development](https://github.com/wanjiru-noreen/2D-game-dev)** | Exploring gameplay mechanics and interactive experiences. |
+
+
+### ♡ Selected Contributions
+
+- **Covenant:** Client website design and frontend development.
+- **Bliss Atelier Perfumes:** Implemented crawlable product and category pages, structured data, canonical URLs and a dynamic sitemap.
+- **FlexiRide:** Contributed to backend services and mobile API authentication.
+- **Paykit Go:** Implemented Airtel Money OAuth token management with caching, refresh and concurrency tests.
+
+<p align="center"><a href="https://portfolio-topaz-nu-l4hexxuqbs.vercel.app"><img src="https://img.shields.io/badge/Explore_my_design_portfolio-893C60?style=for-the-badge" alt="Explore my design portfolio"></a></p>
 
 <img src="assets/journey.svg" alt="Professional Journey" width="100%">
 
@@ -56,7 +66,9 @@ My interests span product design, game development, software engineering, access
 
 <img src="assets/stats.svg" alt="GitHub Statistics" width="100%">
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=wanjiru-noreen&amp;show_icons=true&amp;title_color=893C60&amp;text_color=59354D&amp;icon_color=B97691&amp;bg_color=FFF5F8&amp;border_color=E8C3D1" alt="GitHub statistics"></p>
+<p align="center"><img src="assets/activity.svg" alt="329 contributions in 2026 as of December 16; 16 public-profile repositories; 20 followers" width="100%"></p>
+
+<p align="center"><a href="https://github.com/wanjiru-noreen?tab=overview">View my latest GitHub activity ↗</a></p>
 
 <img src="assets/connect.svg" alt="Let's Connect" width="100%">
 
