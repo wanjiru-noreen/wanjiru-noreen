@@ -1,5 +1,5 @@
 <h1 align="center">Wanjiru Noreen</h1>
-<p align="center"><strong>Product Designer · Software Developer · Aspiring Game Developer</strong></p>
+<p align="center"><strong>Product Designer · Game Developer · Software Developer</strong></p>
 <p align="center">Designing thoughtful experiences. Engineering practical solutions. Exploring interactive worlds.</p>
 
 ---
@@ -11,8 +11,7 @@ I'm a Kenya-based designer and developer working at the intersection of design, 
 - **Product design:** UI/UX, accessibility, user flows and interactive prototypes.
 - **Software engineering:** Go, web development, APIs and payment integrations.
 - **Game development:** Learning Unity and Godot through hands-on projects.
-- **Community:** Zone01 Kisumu, GameUp Academy and open-source collaboration.
-- **Entrepreneurship:** Co-founder of Brencodes.
+- **Professional journey & communities:** Zone01 Kisumu, GameUp Academy, Nia Afrika and open-source collaboration.
 
 ## Technical toolkit
 
@@ -29,6 +28,7 @@ I'm a Kenya-based designer and developer working at the intersection of design, 
 
 | Project | Focus |
 | --- | --- |
+| Covenant | Client project |
 | [Halisi](https://github.com/wanjiru-noreen/halisi) | Product design and development for a cooking gas marketplace |
 | MatLink | Accessible public transport product design |
 | [FlexiRide](https://github.com/Flying-Tea-Squad/flexiride-backend) | Ride-hailing platform; backend services, mobile UI and API security |
